@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Ganti src dengan "./namafile.webp" kalau sudah di-upload ke repo ini biar tidak expired -->
-  <img src="https://media.discordapp.net/attachments/1501558911851823295/1586300550545145886/-__3_2026-09-07-15-42-24-160.webp?ex=6b30cd03&is=6b2f7b83&hm=e2716cc1a422fc14697a62b5d8d52202cac8706e420f03d6c08ed5699867a505&animated=true" width="350" alt="Banner" />
+  <img src="https://postimg.cc/DmhdbxN3" width="350" alt="Banner" />
 
   <h1>Halo, aku Fikri Salim 👋</h1>
   <p>Hampir semua repo di sini dibuat untuk kebutuhan pribadi, eksperimen, dan project komunitas.</p>
