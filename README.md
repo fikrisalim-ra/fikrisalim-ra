@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Ganti src dengan "./namafile.webp" kalau sudah di-upload ke repo ini biar tidak expired -->
-  <img src="https://postimg.cc/DmhdbxN3" width="350" alt="Banner" />
+  <img src="https://i.postimg.cc/v8gPkjLT/mo-ning-dong-zhuang-cha-3-2026-09-07-15-42-24.gif" width="350" alt="Banner" />
 
   <h1>Halo, aku Fikri Salim 👋</h1>
   <p>Hampir semua repo di sini dibuat untuk kebutuhan pribadi, eksperimen, dan project komunitas.</p>
